@@ -4,11 +4,11 @@
 In my free time, I enjoy building different kinds of applications. From the initial idea through concept and implementation to publishing in the store, including all the less glamorous tasks in between: privacy policies, store assets, and app descriptions.
 
 Table of contents:
-- [Sofari](#sofari)
-- [WaitDojo](#waitdojo)
-- [Jobcrawler](#jobcrawler)
-- [DesktopWorlds](#desktopworlds)
-- [Iromori](#iromori)
+- [Sofari](#sofari) (Android App)
+- [WaitDojo](#waitdojo) (AI-powered learning and automation tool)
+- [Jobcrawler](#jobcrawler) (AI-powered job search assistant)
+- [DesktopWorlds](#desktopworlds) (Desktop App)
+- [Iromori](#iromori) (Android game)
 
 ---
 
