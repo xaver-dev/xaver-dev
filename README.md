@@ -59,7 +59,7 @@ Python · sentence-transformers (Embeddings) · scikit-learn (LogisticRegression
 ## [DesktopWorlds](https://github.com/xaver-dev/DesktopWorlds)
 Ein lebender 3D-Schreibtisch für Windows: Ordner und Programme werden Teil der Szene statt eines Icon-Rasters. Zwei Welten
 teilen sich einen Kern.
-→ [Download (Windows)](https://github.com/xaver-dev/DesktopWorlds/releases/latest) · [Trailer ansehen](https://github.com/xaver-dev/DesktopWorlds/releases/latest/download/DesktopWorlds-trailer-de.mp4)
+→ [Download (Windows)](https://github.com/xaver-dev/DesktopWorlds/releases/latest) · [Trailer ansehen](https://github.com/xaver-dev/DesktopWorlds/releases/download/v1.0.0/DesktopWorlds-trailer-de.mp4)
 
 **Planet mit Ringsystem** — ein Krater-Planet mit Saturn-ähnlichem Ring, um den deine
 Ordner als Monde kreisen. <img width="1999" height="1194" alt="Planet mit Ordner-Monden" src="https://github.com/user-attachments/assets/faa8c777-e888-44fd-8e33-afda6b22e8c1" />
