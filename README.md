@@ -59,7 +59,9 @@ Python · sentence-transformers (Embeddings) · scikit-learn (LogisticRegression
 ## [DesktopWorlds](https://github.com/xaver-dev/DesktopWorlds)
 Ein lebender 3D-Schreibtisch für Windows: Ordner und Programme werden Teil der Szene statt eines Icon-Rasters. Zwei Welten
 teilen sich einen Kern.
-→ [Download (Windows)](https://github.com/xaver-dev/DesktopWorlds/releases/latest) · [Trailer ansehen](https://github.com/xaver-dev/DesktopWorlds/releases/download/v1.0.0/DesktopWorlds-trailer-de.mp4)
+→ [Download (Windows)](https://github.com/xaver-dev/DesktopWorlds/releases/latest)
+
+https://github.com/user-attachments/assets/1a3ed6cf-843b-43ca-bec9-d15428b1ee9a
 
 **Planet mit Ringsystem** — ein Krater-Planet mit Saturn-ähnlichem Ring, um den deine
 Ordner als Monde kreisen. <img width="1999" height="1194" alt="Planet mit Ordner-Monden" src="https://github.com/user-attachments/assets/faa8c777-e888-44fd-8e33-afda6b22e8c1" />
@@ -69,7 +71,8 @@ Miniaturstadt im Toon-Stil mit Tuschelinien: echte Gebäude, Wahrzeichen als 3D-
 Verkehr, animierte Menschen, Öffis auf ihren Linien, Gelände, Wetter, Tag und Nacht.
 Beide laufen als eigene Schicht unter allen Fenstern — anklickbar statt nur Hintergrund.
 Ohne Konto, ohne Werbung, kostenlos.
-<img width="1600" height="955" alt="Miniwelt Rom mit dem Kolosseum" src="images/miniwelt-rom.jpg" /> <img width="1600" height="955" alt="Miniwelt Paris mit dem Eiffelturm" src="images/miniwelt-paris.jpg" />
+<img src="images/sydney-opera-house.jpg" width="49%" alt="Miniwelt Sydney mit dem Opernhaus"> <img src="images/paris-eiffel-tower.jpg" width="49%" alt="Miniwelt Paris mit dem Eiffelturm">
+<img src="images/rome-colosseum.jpg" width="49%" alt="Miniwelt Rom mit dem Kolosseum"> <img src="images/amsterdam-dusk.jpg" width="49%" alt="Miniwelt Amsterdam in der Dämmerung">
 
 ## Womit
 
