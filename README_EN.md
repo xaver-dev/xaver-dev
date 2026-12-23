@@ -61,7 +61,7 @@ A living 3D desktop for Windows: folders and applications become part of the sce
 Two different worlds share the same core.
 → [Download (Windows)](https://github.com/xaver-dev/DesktopWorlds/releases/latest)
 
-https://github.com/user-attachments/assets/f859ef88-8b7d-4f56-826c-4b3cb8b12cc8
+https://github.com/user-attachments/assets/afd83e86-0d72-4ede-957a-8ad457bb8e2f
 
 **Planet with a Ring System** — A crater planet with a Saturn-like ring system where your folders orbit as moons. <img width="1999" height="1194" alt="Planet with folder moons" src="https://github.com/user-attachments/assets/a9dd1ce2-f241-4a58-b4a9-9958a3b48ac9" />
 
